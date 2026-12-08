@@ -1,0 +1,6 @@
+a = int(input("Enter the first number: "))
+b = int(input("Enter the second number: "))
+print(f"Both {a} and {b} are equal: {a == b}")
+print(f"{a} is greater than {b}: {a > b}")
+print(f"{a} is less than {b}: {a < b}")
+print(f"{a} and {b} are different: {a != b}")
